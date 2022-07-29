@@ -34,7 +34,7 @@ After the installation of ``miniconda3``, users may follow the steps below to in
     conda activate PanGraphViewer
     ```
 
-## Desktop-based PanGraphViewer
+## Desktop-based version
 1. Users can follow the command line below to install the python3 libraries
  
     ```
@@ -54,7 +54,7 @@ After the installation of ``miniconda3``, users may follow the steps below to in
     conda install pysam 
     ```
 
-## Web browser-based PanGraphViewer
+## Web browser-based version
 1. Users can follow the command line below to install the python3 libraries
     ```
     conda config --add channels conda-forge
