@@ -12,10 +12,9 @@ Depending on the system, users can download the latest ``miniconda3`` at
 * [The macOS version](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh)
 * [The Linux version](https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh)
 
-## Dependency installation
 After the installation of ``miniconda3``, users may follow the steps below to install ``PanGraphViewer``
 
-### Desktop-based PanGraphViewer
+## Preparation for insallation 
 1. Open ``powershell`` or ``terminal``
     
     ***On Windows***
@@ -34,14 +33,16 @@ After the installation of ``miniconda3``, users may follow the steps below to in
     ```
     conda activate PanGraphViewer
     ```
-3. Users can follow the command line below to install the python3 libraries
+
+## Desktop-based PanGraphViewer
+1. Users can follow the command line below to install the python3 libraries
  
     ```
     conda config --add channels conda-forge
     conda config --add channels bioconda
-    conda install pyqt pyqtwebengine configparser pandas bokeh==2.2.3 dna_features_viewer natsort attrdict networkx jinja2==3.0
+    conda install pyqt pyqtwebengine configparser pandas bokeh==2.2.3 dna_features_viewer natsort networkx jinja2==3.0
     ```
-4. Other python3 libraries
+2. Other python3 libraries
  
     ***On Windows***
     ```
@@ -53,7 +54,23 @@ After the installation of ``miniconda3``, users may follow the steps below to in
     conda install pysam 
     ```
 
-### Web browser-based PanGraphViewer
+## Web browser-based PanGraphViewer
+1. Users can follow the command line below to install the python3 libraries
+    ```
+    conda config --add channels conda-forge
+    conda config --add channels bioconda
+    conda install django==3.1.3 django-bootstrap4 requests django-environ djangorestframework configparser natsort networkx 
+    conda install bokeh==2.2.3 dna_features_viewer pandas whitenoise fontawesome-free==5.15 jinja2==3.0
+    ```
+2. Other python3 libraries
+ 
+    ***On Windows***
+    ```
+    conda install m2-base pyfaidx
+    ```
 
-
+    ***On Linux/macOS***
+    ```
+    conda install pysam 
+    ```
 
