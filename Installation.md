@@ -16,9 +16,17 @@ Depending on the system, users can download the latest ``miniconda3`` at
 After the installation of ``miniconda3``, users may follow the steps below to install ``PanGraphViewer``
 
 ### Desktop-based PanGraphViewer
-#### On Windows
-1. User need to find or search **Anaconda Powershell Prompt (miniconda3)** and then open it.
-2. Users are encouraged to set a ``PanGraphViewer`` environment by using
+1. Open ``powershell`` or ``terminal``
+    
+    ***On Windows***
+
+    Users need to find or search ``Anaconda Powershell Prompt (miniconda3)`` and then open it.
+
+    ***On Linux/macOS*** 
+   
+    Users need to find or search ``Terminal`` and then open it.
+
+2. **[Optional]** Users can set a ``PanGraphViewer`` environment by using 
     ```
     conda create -n PanGraphViewer
     ```
@@ -28,22 +36,24 @@ After the installation of ``miniconda3``, users may follow the steps below to in
     ```
 3. Users can follow the command line below to install the python3 libraries
  
-    **Using conda**
     ```
     conda config --add channels conda-forge
     conda config --add channels bioconda
     conda install pyqt pyqtwebengine configparser pandas bokeh==2.2.3 dna_features_viewer natsort attrdict networkx jinja2==3.0
     ```
-    **Using pip** [This is not recommended]
-    
-    Users need to find the downloaded ``panGraphViewer`` package, for example in the ``Downloads`` folder
-
-    ```
-    conda install pip
-    pip install -r C:\Users\%USERNAME%\Downloads\panGraphViewer\panGraphViewerApp\requirements_windows.txt
-    ```
-4. Install cmd tools
+4. Other python3 libraries
+ 
+    ***On Windows***
     ```
     conda install m2-base pyfaidx
     ```
+
+    ***On Linux/macOS***
+    ```
+    conda install pysam 
+    ```
+
+### Web browser-based PanGraphViewer
+
+
 
