@@ -73,3 +73,9 @@ After the installation of ``miniconda3``, users may follow the steps below to in
     conda install pysam 
     ```
 
+**NOTE:**
+If users prefer using ``pip`` to install the python3 libraries, we have provided the option, but it is not recommneded as conflicts may occur during installation. 
+```
+pip install -r requirements.txt           ## On Linux or macOS systems
+pip install -r requirements_windows.txt   ## On Windows systems
+```
