@@ -1,4 +1,4 @@
-# Overall
+## Overall
 **PanGraphViewer** is written in ``python3`` and can run on ``Windows``, ``macOS`` and ``Linux`` systems. 
 
 There are two ``PanGraphViewer`` versions: **Desktop-based version** and **Web browser-based version**
