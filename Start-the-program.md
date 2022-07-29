@@ -1,6 +1,6 @@
 After the installation of the dependencies, users can follow the steps below to start the tool.
 
-## Preparation for start the program
+## Preparation 
 
 1. Open ``powershell`` or ``terminal``
     
@@ -42,3 +42,34 @@ python panGraphViewerApp.py
 **NOTE:**
 1. On Windows systems, users need to use backslash \ rather than the common slash / to go to the target directory.
 2. The logging information will show in ``Anaconda Prompt (miniconda3)`` or ``Terminal`` depending on the system used
+
+
+## Web browser-based version
+***On Windows***
+* If users have put ``panGraphViewer`` on Desktop, users can start the program like
+```
+cd C:\Users\%USERNAME%\Desktop\panGraphViewer\panGraphViewerWeb
+run.bat
+```
+
+* If users have put ``panGraphViewer`` on another drive, users may need to move to the target drive first. For instance, the target drive is ``D``, users can move to the drive by typing ``D:`` in ``Anaconda Prompt (miniconda3)`` and press ``Enter`` first and then move to the ``panGraphViewerApp`` directory to execute by typing
+```
+D:
+cd panGraphViewer\panGraphViewerWeb
+run.bat
+```
+***On Linux/macOS***
+
+Users may use the command line below in ``Terminal`` to open the software
+```
+cd /full/path/to/panGraphViewer/panGraphViewerWeb ## Please modify the path based on your ENV
+bash run.sh
+```
+
+**NOTE:**
+1. the ``IP 0.0.0.0`` in ``run.sh`` can be modified accordingly to such as ``localhost`` if run locally 
+2. Once the words ``Starting development server at http://0.0.0.0:8000/`` or similar information is showing in your ``Terminal`` or ``Anaconda Prompt (miniconda3)``, users can open a browser to open the web-based panGraphViewer. For local machine, users can type ``localhost:8000`` in the browser to open panGraphViewer.
+3. The test account is ``demo`` and the password is ``demodemo``. 
+4. The admin page is something like ``http://localhost:8000/admin`` depending on the IP used and the initial admin account is ``admin`` and the password is ``abcd1234``
+5. Please use the ``go back`` button provided by the web browser to ``move back`` rather than directly clicking the corresponding functions in the web page to perform analyses.
+
