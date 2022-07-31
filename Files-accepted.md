@@ -4,7 +4,7 @@
 ### rGFA
 ``PanGraphViewer`` is designed based on the reference GFA (``rGFA``) file given the flexibility of this data format. 
 
-If users have multiple high-quality genome assemblies from different individuals, they may use [minigraph](https://github.com/lh3/minigraph) (``Linux`` preferred) to generate an ``rGFA`` file. 
+If users have multiple high-quality genome assemblies from different individuals, users may use [minigraph](https://github.com/lh3/minigraph) (``Linux`` preferred) to generate an ``rGFA`` file. 
 
 Before running, the header of the fasta file needs modifying. For example, if users have a fasta file from **Sample1** with a header like:
 ```
@@ -12,7 +12,7 @@ Before running, the header of the fasta file needs modifying. For example, if us
 AAAAAGCCGCGCGCGCTTGCGC
 ```
 
-Users may modify the header to:
+Users need to modify the header to:
 ```
 >Sample1||chr1
 AAAAAGCCGCGCGCGCTTGCGC
@@ -26,7 +26,7 @@ name=`echo $fasta | rev | cut -d"." -f2-| rev`
 sed -e "s/>/>${sample}||/g" $fasta > ${name}.headerModified.fasta
 ```
 
-In ``PanGraphViewer``, we have also provided a python script ``renameFastaHeader.py`` to help this conversion. The script can be found in the ``scripts`` folder under ``panGraphViewer`` --> ``panGraphViewerApp``. Or users can use the Desktop version to convert by clicking ``Tools`` --> ``Format Conversion`` --> ``Modify FASTA Header``.
+In ``PanGraphViewer``, we have provided a python script ``renameFastaHeader.py`` to help this conversion. The script can be found in the ``scripts`` folder under ``panGraphViewer`` --> ``panGraphViewerApp``. Users can also use the Desktop version to convert by clicking ``Tools`` --> ``Format Conversion`` --> ``Modify FASTA Header``. 
 
 ```
 usage: renameFastaHeader.py [-h] [--version] [-f FASTA] [-n NAME] [-o OUTPUT]
@@ -44,19 +44,19 @@ optional arguments:
 **NOTE:** For the sample name, please ``DO NOT`` include ``||``.
 
 
-If users do not modify the header of the fasta files and directly use ``minigraph`` to generate the ``rGFA`` file, ``panGraphViewer`` can still read the file, while some features, such as ``where the node comes from`` would not show in detail. A warning message will display in both UI and the opened ``Terminal`` or ``powershell``.
+If users do not modify the header of the fasta files and directly use ``minigraph`` to generate the ``rGFA`` file, ``panGraphViewer`` can still read the file, while some features, for example ``where the node comes from`` would not show in detail. A warning message will also display in both UI and the opened ``Terminal`` or ``powershell``.
 
 ### GFA_v1
-If users don't have an ``rGFA`` file, but a ``GFA_v1`` file with paths (``P``), users may try to follow the standard [here](https://github.com/lh3/gfatools/blob/master/doc/rGFA.md) to convert your ``GFA`` file into an ``rGFA`` file. 
+If users don't have an ``rGFA`` file, but a ``GFA_v1`` file with paths (``P``), users may follow the standard [here](https://github.com/lh3/gfatools/blob/master/doc/rGFA.md) to convert the ``GFA_v1`` file into an ``rGFA`` file. 
 
-In case it is difficult to do so, we have provided an internal function to help convert such a ``GFA_v1`` file to an ``rGFA`` file. Users can simply select a ``GFA_v1`` file to browse the underlying graph, but a warning message will show if a ``GFA_v1`` rather than an ``rGFA`` is selected. Also, our program will check internally if the input GFA_v1 has ``PATH(P)`` in it. If not, an error message will display.
+In case it is difficult to do so, we have provided an internal function to help this convertion. Users can simply select a ``GFA_v1`` file in PanGraphViewer to browse the underlying graph. However, a warning message will show if a ``GFA_v1`` rather than an ``rGFA`` is selected. Also, our program will check internally if the input GFA_v1 has ``PATH(P)`` in it. If not, an error message will display.
 
-Notably, if the ``GFA_v1`` file is ``big`` (> 1Gb), our program will take a while to perform the conversion from ``GFA_v1`` to ``rGFA``. We recommend using ``gfa2rGFA.py`` located in the ``scripts`` folder to perform the conversion if the file is big.
+**NOTE:** if the ``GFA_v1`` file is ``big`` (> 1Gb), our program will take a while to perform the conversion from ``GFA_v1`` to ``rGFA``. We recommend using ``gfa2rGFA.py`` located in the ``scripts`` folder to perform the conversion if the file is big.
 
 ### VCF
-A ``VCF`` file is also accepted to show the genome graph. Basically, a reference ``fasta`` file is **optional** if the ``VCF`` is a standard one. The program will check the input ``VCF`` file and evaluate if the ``VCF`` file meets the requirement automatically. If not, a warning or an error message will show.
+A ``VCF`` file is also accepted to show the pangenome graph. Basically, a reference ``fasta`` file is **optional** if the ``VCF`` is a standard one. The program will check the input ``VCF`` file and evaluate if the ``VCF`` file meets the requirement automatically. If not, a warning or an error message will show.
 
-Depending on your purpose, ``VCF`` **filtration** is highly recommended before plotting the underlying graph. 
+Depending on the purpose, ``VCF`` **filtration** is highly recommended before plotting the underlying graph. 
 
 Here, we have provided a method to help convert a ``VCF`` file to an ``rGFA`` file. Users can perform the conversion directly through the interface provided in the application or directly use ``vcf2rGFA.py`` under the ``panGraphViewer`` --> ``panGraphViewerApp`` --> ``scripts`` folder. 
 
