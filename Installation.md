@@ -10,11 +10,7 @@
 - The minimum python3 recommended is ``python3.6``.
 
 ## Miniconda3 
-Depending on the system, users can download the latest ``miniconda3`` at
-
-* [The Windows version](https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe)
-* [The macOS version](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh)
-* [The Linux version](https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh)
+Depending on the system, users can download ``miniconda3`` at the [offical website](https://docs.conda.io/en/latest/miniconda.html)
 
 After the installation of ``miniconda3``, users may follow the steps below to install ``PanGraphViewer``
 
