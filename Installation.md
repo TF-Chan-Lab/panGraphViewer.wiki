@@ -12,6 +12,8 @@
 ## Miniconda3 
 Depending on the system, users can download ``miniconda3`` at the [offical website](https://docs.conda.io/en/latest/miniconda.html)
 
+To make it easy, we recommond installing ``pkg`` version on ``macOS`` and ``exe`` on ``Windows``.
+
 After the installation of ``miniconda3``, users may follow the steps below to install ``PanGraphViewer``
 
 ## Preparation for insallation 
