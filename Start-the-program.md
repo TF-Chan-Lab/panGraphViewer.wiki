@@ -67,9 +67,8 @@ bash run.sh
 ```
 
 **NOTE:**
-1. the ``IP 0.0.0.0`` in ``run.sh`` can be modified accordingly to such as ``localhost`` if run locally 
-2. Once the words ``Starting development server at http://0.0.0.0:8000/`` or similar information is showing in the ``Terminal`` or ``Anaconda Prompt (miniconda3)``, users can open a browser to open the web-based panGraphViewer. For local machine, users can type ``localhost:8000`` in the browser to open panGraphViewer.
-3. The test account is ``demo`` and the password is ``demodemo``. 
-4. The admin page is something like ``http://localhost:8000/admin`` depending on the IP used and the initial admin account is ``admin`` and the password is ``abcd1234``
-5. Please use the ``go back`` button provided by the web browser to ``move back`` rather than directly clicking the corresponding functions in the web page to perform analyses.
+1. Once the words ``Starting development server at http://0.0.0.0:8000/`` or similar information is showing in the ``Terminal`` or ``Anaconda Prompt (miniconda3)``, users can open a browser to open the web-based panGraphViewer. For local machine, users can type ``localhost:8000`` in the browser to open panGraphViewer.
+2. The test account is ``demo`` and the password is ``demodemo``. 
+3. The admin page is something like ``http://localhost:8000/admin`` depending on the IP used and the initial admin account is ``admin`` and the password is ``abcd1234``
+4. Please use the ``go back`` button provided by the web browser to ``move back`` rather than directly clicking the corresponding functions in the web page to perform analyses.
 
