@@ -71,5 +71,5 @@ bash run.sh
 2. The test account is ``demo`` and the password is ``demodemo``. 
 3. The admin page is something like ``http://localhost:8000/admin`` depending on the IP used and the initial admin account is ``admin`` and the password is ``abcd1234``
 4. Please use the ``go back`` button provided by the web browser to ``move back`` rather than directly clicking the corresponding functions in the web page to perform analyses.
-5. We have provided a docker image for the ``web-based`` PanGraphViewer, users would follow the [steps](https://github.com/TF-Chan-Lab/panGraphViewer/tree/main/panGraphViewerWeb#2-using-docker) to install and run the program
+5. We have provided a ``docker image`` for the ``web-based`` PanGraphViewer, users would follow the [steps](https://github.com/TF-Chan-Lab/panGraphViewer/tree/main/panGraphViewerWeb#2-using-docker) to install and run the program
 
