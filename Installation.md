@@ -61,7 +61,8 @@ After the installation of ``miniconda3``, users may follow the steps below to in
     ```
     conda config --add channels conda-forge
     conda config --add channels bioconda
-    conda install django==3.1.3 django-bootstrap4 requests django-environ djangorestframework configparser natsort networkx bokeh==2.2.3 dna_features_viewer pandas whitenoise fontawesome-free==5.15 jinja2==3.0
+    conda install pip django==3.1.3 django-bootstrap4 requests django-environ djangorestframework configparser natsort networkx bokeh==2.2.3 dna_features_viewer pandas whitenoise jinja2==3.0
+    pip install fontawesome-free==5.15
     ```
 2. One more installation
  
